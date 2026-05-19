@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Dynamic Services | Premium Solutions</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="hero">
+        <h1>✨ Dynamic Services Suite</h1>
+        <p>
+          Powerful solutions backed by real-time database — curated just for you
+        </p>
+      </div>
+
+      <!-- Search & Filter Controls (Advanced features) -->
+      <div class="controls-panel">
+        <div class="search-wrapper">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search services by title or description..."
+            autocomplete="off"
+          />
+        </div>
+        <div class="filter-group" id="categoryFilterGroup">
+          <button data-category="all" class="filter-btn active">All</button>
+          <!-- dynamic category buttons will be injected here from API results -->
+        </div>
+      </div>
+
+      <!-- Services Grid -->
+      <div id="servicesGridContainer" class="services-grid">
+        <!-- loader appears here -->
+        <div class="loader-container">
+          <div class="spinner"></div>
+        </div>
+      </div>
+
+      <!-- Pagination section -->
+      <div id="paginationControls" class="pagination"></div>
+      <div class="footer-note">
+        ⚡ Fully dynamic — data fetched from integrated database API | Hover &
+        responsive
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
